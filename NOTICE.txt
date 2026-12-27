@@ -1,0 +1,3 @@
+MediaPipe Tasks Vision and Hand Landmarker — Google LLC
+https://github.com/google-ai-edge/mediapipe
+Apache License 2.0, see Apache-2.0.txt
