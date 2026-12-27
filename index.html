@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"
+    />
+    <meta name="theme-color" content="#071a2d" />
+    <meta name="description" content="裁月 · 指尖御剑。用手势、鼠标或触控驾驭飞剑，迎战十波妖兽，守护月轮。" />
+    <title>裁月 · 指尖御剑 | MOONBLADE</title>
+    <link rel="icon" href="./mark.svg" />
+    <link rel="preload" href="./art/sky.webp" as="image" />
+    <link rel="preload" href="./art/jian.webp" as="image" />
+    <script type="module" crossorigin src="./assets/index-ObUTwyN-.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DkX-roMP.css">
+  </head>
+  <body>
+    <main id="game">
+      <canvas id="world" aria-label="裁月 · 御剑战场"></canvas>
+      <section id="home" aria-label="主菜单">
+        <div class="tools">
+          <button class="orb" data-action="sound" title="声音" aria-label="声音">
+            <i data-icon="sound"></i>
+          </button>
+          <button class="orb" data-action="settings" title="游戏设置" aria-label="游戏设置">
+            <i data-icon="settings"></i>
+          </button>
+          <button class="orb" data-action="full" title="全屏" aria-label="全屏">
+            <i data-icon="full"></i>
+          </button>
+        </div>
+        <div class="entrance">
+          <h1>
+            <img id="title" src="./art/title.webp" alt="裁月" /><span class="seal">指尖<br />御剑</span>
+          </h1>
+          <div class="english"><em></em>MOONBLADE<em></em></div>
+          <nav>
+            <button class="ribbon bright" data-action="story"><i data-icon="swords"></i>开始御剑</button>
+            <button class="ribbon" data-action="endless"><i data-icon="infinity"></i>无尽挑战</button>
+          </nav>
+          <div class="subnav">
+            <button data-action="learn"><i data-icon="hand"></i>手势教学</button><span></span>
+            <button data-action="medals"><i data-icon="award"></i>成就图鉴</button>
+          </div>
+        </div>
+        <footer>
+          <div class="record"><i data-icon="cup"></i>最高分<strong id="best">0</strong></div>
+          <div class="switch" aria-label="操作模式">
+            <button data-action="hand"><i data-icon="camera"></i>手势</button>
+            <button data-action="pointer"><i data-icon="mouse"></i>鼠标 / 触控</button>
+          </div>
+          <div class="credit">作者 <b>辉哥</b></div>
+        </footer>
+      </section>
+      <section id="hud" hidden>
+        <div id="points">
+          <div id="mode">守月</div>
+          <strong id="score">000000</strong>
+          <div id="combo"></div>
+        </div>
+        <div id="status">
+          <div class="wave"><b id="wave"></b><span id="timer"></span></div>
+          <div class="bar life">
+            <div id="hp"></div>
+            <span id="health"></span>
+          </div>
+          <div id="boss" hidden>
+            <div id="bossName"></div>
+            <div class="bar red"><div id="bossHP"></div></div>
+          </div>
+        </div>
+        <div class="tools">
+          <button class="orb" data-action="cam" title="摄像头预览" aria-label="摄像头预览">
+            <i data-icon="camera"></i>
+          </button>
+          <button class="orb" data-action="settings" title="设置" aria-label="游戏设置">
+            <i data-icon="settings"></i>
+          </button>
+          <button class="orb" data-action="pause" title="暂停" aria-label="暂停">
+            <i data-icon="pause"></i>
+          </button>
+        </div>
+        <div id="perks"></div>
+        <div id="abilities">
+          <button id="charge" class="ability" aria-label="长按蓄力">
+            <i data-icon="blade"></i><small>蓄力</small><b></b>
+          </button>
+          <button id="ultimate" aria-label="万剑归宗">
+            <span id="energyText"></span>
+            <div class="bar spirit"><div id="energy"></div></div>
+          </button>
+          <button id="defend" class="ability" aria-label="长按格挡">
+            <i data-icon="shield"></i><small>格挡</small><b></b>
+          </button>
+        </div>
+        <div id="tip"></div>
+      </section>
+      <div id="camera" hidden>
+        <video id="feed" muted playsinline></video><canvas id="bones"></canvas>
+        <div class="camlabel">
+          <span id="gesture"></span
+          ><button data-action="small" title="缩放预览" aria-label="缩放预览">
+            <i data-icon="full"></i>
+          </button>
+        </div>
+      </div>
+      <div id="overlay" hidden></div>
+      <div id="cursor" hidden></div>
+      <div id="note" role="status" hidden></div>
+    </main>
+    
+  </body>
+</html>
